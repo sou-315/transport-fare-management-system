@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Java compiled files
+*.class
+
+# Build folders
+production/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
